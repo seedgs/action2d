@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://d4h6twgxcuesm"]
+
+[ext_resource type="Script" uid="uid://lldhie5eby1j" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
+[ext_resource type="Texture2D" uid="uid://leoa33goolx1" path="res://Scenes/Material/Character/idle/character_idle_01.png" id="2_a3d8c"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_uvnfx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.251168, 0.251168)
+texture = ExtResource("2_a3d8c")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-77, -132, -72, -104, -63, -79, -51, -59, -39, -46, -21, -26, -15, -19, -18, -18, -10, -7, -22, 11, -38, 26, -52, 32, -51, 42, -41, 53, -39, 48, -36, 47, -25, 55, -22, 58, -24, 74, -24, 93, -23, 109, -20, 123, -15, 133, -13, 135, -17, 106, -16, 84, -15, 64, -13, 54, -5, 55, -6, 63, -9, 85, -10, 106, -9, 129, -5, 136, -6, 114, -3, 90, 4, 65, 7, 58, 13, 56, 24, 55, 32, 50, 40, 46, 43, 45, 50, 41, 38, 31, 27, 17, 18, 5, 12, -6, 13, -9, 23, -18, 22, -22, 26, -29, 28, -42, 27, -56, 20, -75, 7, -93, -9, -110, -23, -120, -45, -131, -55, -136, -25, -104, -13, -87, -9, -73, -9, -70, -28, -85, -43, -101, -63, -121)

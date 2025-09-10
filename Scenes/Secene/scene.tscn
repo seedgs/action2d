@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://dwqv6belu5osb"]
+
+[ext_resource type="PackedScene" uid="uid://d4h6twgxcuesm" path="res://Scenes/Player/player.tscn" id="1_1vaxr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vaxr"]
+size = Vector2(735.5, 8)
+
+[node name="Scene" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+
+[node name="Player" parent="." instance=ExtResource("1_1vaxr")]
+position = Vector2(918, 576)
+
+[node name="Floor" type="Node2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+position = Vector2(909, 717)
+shape = SubResource("RectangleShape2D_1vaxr")
