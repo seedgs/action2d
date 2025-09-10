@@ -4,7 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://leoa33goolx1" path="res://Scenes/Material/Character/idle/character_idle_01.png" id="2_a3d8c"]
 
 [node name="Player" type="CharacterBody2D"]
+collision_mask = 2
 script = ExtResource("1_uvnfx")
+gravity_force = 11.0
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(0.251168, 0.251168)
