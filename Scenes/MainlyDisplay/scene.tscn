@@ -9,18 +9,15 @@ size = Vector2(1128, 39.5)
 
 [node name="Scene" type="Node2D"]
 
-[node name="Player" parent="." instance=ExtResource("1_fggdy")]
-position = Vector2(9, -331)
-floor_stop_on_slope = false
-floor_block_on_wall = false
-
 [node name="Camera2D" type="Camera2D" parent="." node_paths=PackedStringArray("player")]
-scale = Vector2(1, 1)
+ignore_rotation = false
 script = ExtResource("2_hypla")
 player = NodePath("../Player")
 
+[node name="Player" parent="." instance=ExtResource("1_fggdy")]
+
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(-608, 95)
+position = Vector2(-608, 412)
 scale = Vector2(0.868201, 0.868201)
 texture = ExtResource("2_a8m6x")
 centered = false
@@ -31,5 +28,5 @@ centered = false
 collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor/StaticBody2D"]
-position = Vector2(-30, 139.25)
+position = Vector2(-19, 461)
 shape = SubResource("RectangleShape2D_p40ku")

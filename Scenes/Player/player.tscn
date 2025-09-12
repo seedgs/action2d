@@ -9,7 +9,7 @@ slide_on_ceiling = false
 script = ExtResource("1_uvnfx")
 gravity_force = 40.0
 speed_horizonal = 7.0
-first_jump_force = 20.0
+first_jump_force = 15.0
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(0.251168, 0.251168)
